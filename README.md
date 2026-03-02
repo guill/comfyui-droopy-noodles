@@ -2,6 +2,8 @@
 
 A ComfyUI extension that makes your node connections delightfully droopy. (Disclaimer: despite what it may look like, this extension will *not* make your monitor taste like spaghetti.)
 
+![Droopy Noodles in action](screenshots/droopy-noodles-canvas.png)
+
 ## What Makes Your Noodles Droopy
 
 - **Gravity-affected noodles**: Your connections succumb to the inexorable pull of gravity
@@ -24,9 +26,13 @@ A ComfyUI extension that makes your node connections delightfully droopy. (Discl
 4. Select "Droopy" as your "Link Render Mode"
 5. Enjoy
 
+![Selecting Droopy link render mode in Settings](screenshots/droopy-settings-dropdown.png)
+
 ## Noodle Tuning Parameters
 
 You can fine-tune your noodle droopiness with scientifically-proven parameters in the "DroopyNoodles" category of Settings.
+
+![DroopyNoodles tuning parameters](screenshots/droopy-noodles-settings.png)
 
 ## Performance (Will It Cook My CPU?)
 
